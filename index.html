@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Whitmore Academy</title>
+  <meta name="description" content="Whitmore Academy is a boarding and day middle school for grades 6–8 in the hills of New Hampshire.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Show the loader and hold the hero intro until main.js takes over (skipped for reduced motion)
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      document.documentElement.classList.add("motion", "is-loading");
+      setTimeout(function () { document.documentElement.classList.remove("motion", "is-loading"); }, 10000);
+    }
+  </script>
+</head>
+<body>
+  <!-- LOADER (visible only while html.is-loading) -->
+  <div class="loader" aria-hidden="true">
+    <span class="loader__brand">Whitmore</span>
+    <div class="loader__bottom">
+      <span class="loader__num"><span class="loader__count">000</span></span>
+      <span class="loader__tag">A middle school where curiosity lives</span>
+    </div>
+    <span class="loader__bar"></span>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero photo" style="--img:url('assets/hero.jpg'); --shade:.35">
+    <nav class="nav" aria-label="Main">
+      <div class="nav__left">
+        <a class="brand" href="#">Whitmore</a>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#vision">About</a></li>
+          <li><a href="#contact">Admissions</a></li>
+          <li><a href="#path">Academics</a></li>
+          <li><a href="#boarding">Boarding</a></li>
+        </ul>
+      </div>
+      <a class="pill pill--glass" href="#contact"><span class="pill__dot"></span>Inquire</a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+    </nav>
+
+    <div class="hero__bottom">
+      <h1 class="display display--xl">A Middle School<br>Where Curiosity Lives</h1>
+      <div class="hero__aside">
+        <p class="lead">Boarding &amp; day school<br>for grades 6–8</p>
+        <a class="pill" href="#path"><span class="pill__dot"></span>Explore Programs</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- VALUES -->
+    <section class="values" aria-label="Our values">
+      <span>CURIOUS</span><i aria-hidden="true"></i><span>KIND</span><i aria-hidden="true"></i><span>BRAVE</span>
+    </section>
+
+    <!-- VISION -->
+    <section class="split" id="vision">
+      <div class="split__text">
+        <h2 class="label">Our Vision</h2>
+        <p class="body-lg">Since 1891, we’ve helped students ages 11–14 discover who they are — in small classes, with teachers who know them by name.</p>
+        <div class="actions">
+          <a class="pill" href="#path"><span class="pill__dot"></span>Explore Programs</a>
+          <a class="pill" href="#contact"><span class="pill__dot"></span>Visit Us</a>
+        </div>
+      </div>
+      <div class="split__image photo" style="--img:url('assets/vision.jpg'); --shade:.2">
+        <p class="display display--md">Small School.<br>Big Possibilities.</p>
+      </div>
+    </section>
+
+    <!-- FIND YOUR PATH -->
+    <h2 class="band" id="path">FIND YOUR PATH</h2>
+    <section class="grades">
+      <article class="grade photo" style="--img:url('assets/grade-6.jpg')">
+        <span class="chip">GRADE 6</span>
+        <div class="grade__bottom">
+          <h3 class="display display--grade">Discover</h3>
+          <p>Find your footing, make friends and build strong habits.</p>
+        </div>
+      </article>
+      <article class="grade photo" style="--img:url('assets/grade-7.jpg')">
+        <span class="chip">GRADE 7</span>
+        <div class="grade__bottom">
+          <h3 class="display display--grade">Explore</h3>
+          <p>Try new subjects, sports and the arts — no tryouts needed.</p>
+        </div>
+      </article>
+      <article class="grade photo" style="--img:url('assets/grade-8.jpg')">
+        <span class="chip">GRADE 8</span>
+        <div class="grade__bottom">
+          <h3 class="display display--grade">Lead</h3>
+          <p>Lead clubs, mentor younger students and get ready for high school.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ALSO AT WHITMORE -->
+    <section class="also">
+      <h2>ALSO AT WHITMORE</h2>
+      <ul class="tags">
+        <li><a href="#boarding">BOARDING</a></li>
+        <li><a href="#path">ATHLETICS</a></li>
+        <li><a href="#path">THE ARTS</a></li>
+        <li><a href="#contact">SUMMER CAMP</a></li>
+      </ul>
+    </section>
+
+    <!-- BOARDING LIFE + QUOTES -->
+    <section class="boarding photo" id="boarding" style="--img:url('assets/boarding.jpg'); --shade:.45">
+      <div class="boarding__left">
+        <span class="badge">★&nbsp;&nbsp;60% Of Students Board</span>
+        <h2 class="display display--lg">A Home<br>Away From Home</h2>
+        <a class="pill" href="#contact"><span class="pill__dot"></span>Boarding Life</a>
+      </div>
+      <figure class="quote" aria-live="polite">
+        <span class="quote__mark" aria-hidden="true">“</span>
+        <blockquote class="quote__text">My dorm parents felt like family. I found my voice here.</blockquote>
+        <figcaption class="quote__who">
+          <img class="quote__avatar" src="assets/avatar.jpg" alt="" width="40" height="40">
+          <span class="quote__name">Maya R. · Class of 2024</span>
+        </figcaption>
+        <div class="quote__nav">
+          <button class="circle circle--light" data-dir="-1" aria-label="Previous quote">←</button>
+          <button class="circle circle--light" data-dir="1" aria-label="Next quote">→</button>
+        </div>
+      </figure>
+    </section>
+
+    <!-- THE HEART OF WHITMORE -->
+    <h2 class="band">THE HEART OF WHITMORE</h2>
+    <section class="split">
+      <div class="split__text">
+        <h3 class="label">Our Promise</h3>
+        <p class="body-lg">Every student has an advisor who knows them, challenges them and cheers them on — every single day.</p>
+      </div>
+      <div class="split__image photo" style="--img:url('assets/advisors.jpg'); --shade:.2">
+        <p class="display display--md">Known By Name.</p>
+      </div>
+    </section>
+
+    <!-- KEY NUMBERS -->
+    <section class="stats" aria-label="Whitmore at a glance">
+      <div class="stat"><strong>1891</strong><span>Founded</span></div>
+      <div class="stat"><strong>180</strong><span>Students</span></div>
+      <div class="stat"><strong>6:1</strong><span>Student–teacher ratio</span></div>
+      <div class="stat"><strong>22</strong><span>Countries</span></div>
+    </section>
+
+    <!-- EVENTS -->
+    <h2 class="band">UPCOMING EVENTS</h2>
+    <section class="events">
+      <a class="event" href="#" data-img="assets/grade-8.jpg">
+        <time datetime="2026-12-06">DEC 06</time><span class="event__title">Winter Concert</span><span class="event__time">7:00 PM</span><span class="circle" aria-hidden="true">↗</span>
+      </a>
+      <a class="event" href="#" data-img="assets/cta.jpg">
+        <time datetime="2026-12-13">DEC 13</time><span class="event__title">Virtual Open House</span><span class="event__time">11:00 AM ET</span><span class="circle" aria-hidden="true">↗</span>
+      </a>
+      <a class="event" href="#" data-img="assets/contact.jpg">
+        <time datetime="2027-01-10">JAN 10</time><span class="event__title">Shadow Day</span><span class="event__time">9:00 AM</span><span class="circle" aria-hidden="true">↗</span>
+      </a>
+      <a class="event" href="#" data-img="assets/advisors.jpg">
+        <time datetime="2027-01-15">JAN 15</time><span class="event__title">Application Deadline</span><span class="event__time">11:59 PM ET</span><span class="circle" aria-hidden="true">↗</span>
+      </a>
+    </section>
+
+    <!-- CONTACT -->
+    <h2 class="band">REACH OUT TO US</h2>
+    <section class="contact photo" id="contact" style="--img:url('assets/contact.jpg'); --shade:.55">
+      <div class="contact__left">
+        <p class="label">Contact Us</p>
+        <h2 class="display display--lg">Come See It<br>For Yourself</h2>
+      </div>
+      <form class="form" id="contact-form" novalidate>
+        <div class="form__row">
+          <label>First Name<input name="first" type="text" placeholder="Jane" autocomplete="given-name" required></label>
+          <label>Last Name<input name="last" type="text" placeholder="Smith" autocomplete="family-name" required></label>
+        </div>
+        <div class="form__row">
+          <label>Email<input name="email" type="email" placeholder="jane@email.com" autocomplete="email" required></label>
+          <label>Phone<input name="phone" type="tel" placeholder="(555) 010-0000" autocomplete="tel"></label>
+        </div>
+        <label>Interested In
+          <select name="interest" required>
+            <option value="" selected disabled>Select…</option>
+            <option>Grade 6 admission</option>
+            <option>Grade 7 admission</option>
+            <option>Grade 8 admission</option>
+            <option>Boarding</option>
+            <option>Campus visit or shadow day</option>
+            <option>Tuition &amp; financial aid</option>
+            <option>Summer camp</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>Message<textarea name="message" rows="4" placeholder="Write…"></textarea></label>
+        <button class="form__submit" type="submit">Submit</button>
+        <p class="form__status" role="status"></p>
+      </form>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta photo" style="--img:url('assets/cta.jpg'); --shade:.5">
+      <h2 class="display display--cta">START YOUR<br>JOURNEY TODAY</h2>
+      <div class="cta__aside">
+        <p class="lead lead--sm">Book a visit or a shadow day and see where your child fits.</p>
+        <div class="actions">
+          <a class="pill" href="#contact"><span class="pill__dot"></span>Inquire Now</a>
+          <a class="pill" href="#contact"><span class="pill__dot"></span>Schedule A Visit</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <p class="footer__logo">Whitmore</p>
+        <p class="footer__tag">A boarding &amp; day middle school for grades 6–8.</p>
+        <p class="footer__addr">200 Ridge Road, Whitmore, NH 03000</p>
+      </div>
+      <nav class="footer__col" aria-label="School"><h3>School</h3><a href="#">Home</a><a href="#vision">About</a><a href="#path">Academics</a><a href="#boarding">Boarding</a></nav>
+      <nav class="footer__col" aria-label="Admissions"><h3>Admissions</h3><a href="#contact">Inquire</a><a href="#contact">Visit</a><a href="#contact">Apply</a><a href="#contact">Tuition &amp; Aid</a></nav>
+      <nav class="footer__col" aria-label="Legal"><h3>Legal</h3><a href="#">Privacy Policy</a><a href="#">Accessibility</a><a href="#">Non-Discrimination</a></nav>
+      <nav class="footer__col" aria-label="Socials"><h3>Socials</h3><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">YouTube</a></nav>
+    </div>
+    <div class="footer__bottom">
+      <p>Copyright © 2026 Whitmore Academy. All rights reserved.</p>
+      <p>admissions@example.edu</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
